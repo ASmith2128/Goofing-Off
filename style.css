@@ -4,6 +4,9 @@ header {
     background-color: rgb(167, 2, 2);
     font-size: 100%;
     width: 90%;
+    border-style: solid;
+    border-color: gray;
+    border-width: 5px;
 }
 
 body {
