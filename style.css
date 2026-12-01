@@ -1,5 +1,4 @@
 header {
-    margin:5px;
     text-align:center;
     color: black;
     background-color: rgb(167, 2, 2);
@@ -8,7 +7,6 @@ header {
 }
 
 body {
-    margin:5px;
     text-align:center;
     background-color: rgb(90, 31, 31);
 }
