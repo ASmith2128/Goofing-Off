@@ -1,7 +1,7 @@
 header {
     text-align:center;
     color: black;
-    background-color: rgb(167, 2, 2);
+    background-color: rgb(194, 1, 1);
     font-size: 100%;
     width: 90%;
     border-style: solid;
@@ -10,6 +10,6 @@ header {
 }
 
 body {
-    text-align:center;
+    align-content: center;
     background-color: rgb(90, 31, 31);
 }
