@@ -18,7 +18,7 @@ function increment() {
 }
 
 function display() {
-    text.innerHTML = number;
+    text.innerHTML = parseInt(number,10);
 }
 
 function loadData() {
