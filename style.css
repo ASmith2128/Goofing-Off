@@ -6,6 +6,14 @@ body {
     border-color: rgb(77, 77, 77);
     border-width: 10px;
     border-style: solid;
+    
+}
+
+mainholder {
+    align-self: center;
+}
+
+#scoreHolder, #main_button {
     height: 50px;
     align-self: center;
     width: 50%;
@@ -13,8 +21,5 @@ body {
     color: rgb(0, 0, 0);
     font-weight: bold;
     font-family: 'Times New Roman', Times, serif;
-}
-
-mainholder {
-    align-self: center;
+    margin: 5px;
 }
