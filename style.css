@@ -1,18 +1,3 @@
-header {
-    text-align:center;
-    color: black;
-    background-color: rgb(255, 255, 255);
-    font-size: 20px;
-    width: 90%;
-    margin-top: 5px;
-    margin-bottom: 5px;
-    margin-right: 5%;
-    margin-left: 5%;
-    border-style: solid;
-    border-color: rgb(0, 0, 0);
-    border-width: 10px;
-}
-
 body {
-    background-color: rgb(90, 31, 31);
+    background-color: rgb(143, 255, 255);
 }
