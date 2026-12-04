@@ -11,12 +11,12 @@ body {
 }
 
 mainholder {
-    align-self: center;
+    align-content: center;
 }
 
 #scoreHolder, #main_button {
-    height: 50px;
-    align-self: center;
+    height: 100px;
+    text-align: center;
     width: 50%;
     font-size: 90%;
     color: rgb(0, 0, 0);
