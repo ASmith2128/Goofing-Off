@@ -18,11 +18,11 @@ function increment() {
 }
 
 function display() {
-    text.innerHTML = parseInt(number,10);
+    text.innerHTML = number;
 }
 
 function loadData() {
-    const stored = localStorage.getItem("score");
+    const stored = parseInt(localStorage.getItem("score"),10);
     if (stored) {
         number = stored;
     }
