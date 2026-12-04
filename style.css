@@ -5,6 +5,7 @@ body {
     background-color: white;
     border-color: rgb(77, 77, 77);
     border-width: 10px;
+    scale: 100%;
     border-style: solid;
     
 }
@@ -22,4 +23,13 @@ mainholder {
     font-weight: bold;
     font-family: 'Times New Roman', Times, serif;
     margin: 5px;
+}
+
+#main_button:hover {
+    background-color: rgba(255, 255, 255, 0.507);
+}
+
+#main_button:active {
+    background-color: rgba(255, 255, 255, 0.24);
+    scale: 105%;
 }
