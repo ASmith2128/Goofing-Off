@@ -1,20 +1,13 @@
 body {
     background-color: rgb(143, 255, 255);
 }
-#main_button {
-    background-color: white;
-    border-color: rgb(77, 77, 77);
-    border-width: 10px;
-    scale: 100%;
-    border-style: solid;
-    
-}
+
 
 mainholder {
     align-content: center;
 }
 
-#scoreHolder, #main_button {
+#scoreHolder, #main_button, #reset_button {
     padding: 5px;
     text-align: center;
     width: 50%;

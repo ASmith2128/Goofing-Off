@@ -8,10 +8,23 @@ let text = document.createElement("h1");
 text.setAttribute("id","scoreHolder");
 document.getElementById("holds").appendChild(text);
 
+let button = document.createElement("button");
+button.setAttribute("class","clickable");
+button.setAttribute("id","reset_button");
+button.innerHTML = "reset";
+button.setAttribute("onclick","reset")
+
 let number = 0;
 
 function increment() {
     number+=1;
+    localStorage.setItem("score",number);
+
+    display();
+}
+
+function reset() {
+    number=0;
     localStorage.setItem("score",number);
 
     display();
