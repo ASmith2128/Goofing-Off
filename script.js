@@ -7,7 +7,8 @@ const Splashes = ["Now with 50% more game!",
     "Yellow compliments black, no one can tell me otherwise.",
     "John code.",
     "99% of gamers can't solve this!",
-    "Responsible for 0 fatalities!"
+    "Responsible for 0 fatalities!",
+    "Fits in your pocket!"
 ]
 
 
