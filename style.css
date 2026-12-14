@@ -6,21 +6,26 @@ body{
 	height:100%;
 	width:100%;
 	text-align:center;
-	font-family:monospace;
+	font-family:'Courier New', Courier, monospace;
 }
 
 header {
+	
 	border-color:#ffffff;
 	border-style:solid;
 	border-width:5px;
 	width:90%;
+	display:flex;
 	margin:auto;
 }
 header h1 {
+	width:80%;
+	text-align:center;
 	font-size:80px;
 	margin:auto;
 }
 #splash {
+	text-align:left;
 	font-size:20px;
 	font-style:italic;
 	color:#fff700;
