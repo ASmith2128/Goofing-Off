@@ -32,12 +32,6 @@ hello();
 
 console.log("Script Loaded.")
 
-let arrowg = 1;
-function die() {
-    document.getElementById("gus").innerHTML = OmegaNum(13).arrow(arrowg)(5).toString();
-    arrowg +=1;
-}
-
 
 
 
