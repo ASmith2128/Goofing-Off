@@ -8,7 +8,19 @@ let Splashes = ["Now with 50% more game!",
     "John code.",
     "99% of gamers can't solve this!",
     "Responsible for 0 fatalities!",
-    "Fits in your pocket!"
+    "Fits in your pocket!",
+    "Pocket sand!",
+    "Generational losses beyond your imagination!",
+    "100% off!",
+    "Gusmart Exclusive!",
+    "The funky burger",
+    "What even happens here? I dunno.",
+    "Local math class concludes they have found x, local pirates furious!",
+    "We removed joe.",
+    "9/10 Doctors Recommend!",
+    "Best served warm.",
+    "No, you can't put this in your microwave",
+    "Can't get this from an egg!"
 ]
 
 
