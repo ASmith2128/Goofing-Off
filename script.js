@@ -15,7 +15,6 @@ const Splashes = ["Now with 50% more game!",
 function hello() {
     document.getElementById("splash").innerHTML = Splashes[Math.floor(Math.random()*Splashes.length)];
 }
-if (document.getElementById("splash") != null) {
-    hello();
-}
+
+hello();
 
