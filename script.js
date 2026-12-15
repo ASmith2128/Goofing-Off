@@ -33,3 +33,6 @@ hello();
 
 console.log("Script Loaded.")
 
+let x = new Decimal(1e11111111);
+console.log(x);
+
