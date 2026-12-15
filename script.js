@@ -1,4 +1,5 @@
 let ts = 20;
+let su = [new Decimal(0)];
 let score = new Decimal(0);
 let base = new Decimal(1);
 let mult = new Decimal(1);
@@ -9,10 +10,19 @@ function update() {
     score = score.add(base/ts.mul(mult).pow(exp));
 
     
-    document.getElementById("score").innerHTML = score.mul(100).trunc().div(100);
+    document.getElementById("score").innerHTML = score;
     
 }
 
+function sup1() {
+    let needed = su[0].add(1).pow(1.1).mult(10)
+    if score.gte_tolerance(needed) {
+        su[0].add(1);
+        base.add(1);
+    }
+}
+
+document.getElementById("su1").addEventListener("click", sup1);
 
 console.log("Script Loaded.")
 update();
