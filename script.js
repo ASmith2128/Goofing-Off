@@ -24,15 +24,22 @@ let Splashes = ["Now with 50% more game!",
     "You can get hit by a space rock at any given moment."
 ]
 
+let score = new Decimal(0);
 
 function hello() {
     document.getElementById("splash").innerHTML = Splashes[Math.floor(Math.random()*Splashes.length)];
 }
 
+function update() {
+    document.getElementById("score").innerHTML = score;
+    score = add(score,1);
+}
+
 hello();
 
 console.log("Script Loaded.")
+update();
+let updateTimer = setInterval(update, 50);
 
-let x = new Decimal(1e11111111);
-console.log(x);
+
 
