@@ -31,3 +31,6 @@ function hello() {
 hello();
 
 console.log("Script Loaded.")
+
+let x = new Decimal(99999e11);
+console.log(x);
