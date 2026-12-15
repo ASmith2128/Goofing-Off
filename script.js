@@ -20,7 +20,8 @@ let Splashes = ["Now with 50% more game!",
     "9/10 Doctors Recommend!",
     "Best served warm.",
     "No, you can't put this in your microwave",
-    "Can't get this from an egg!"
+    "Can't get this from an egg!",
+    "You can get hit by a space rock at any given moment."
 ]
 
 
