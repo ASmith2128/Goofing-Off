@@ -3,7 +3,7 @@ let score = new Decimal(0);
 
 
 function update() {
-    score = add(score,1);
+    score = score.add(1);
 
     
     document.getElementById("score").innerHTML = score;
