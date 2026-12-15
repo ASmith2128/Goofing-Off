@@ -33,10 +33,3 @@ hello();
 
 console.log("Script Loaded.")
 
-// what am i even doin
-git clone git://github.com/Patashu/break_eternity.js.git
-cd break_infinity.js
-
-npm ci
-
-npm run build
