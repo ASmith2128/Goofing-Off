@@ -6,7 +6,7 @@ function update() {
     score = score.add(0.05);
 
     
-    document.getElementById("score").innerHTML = score.trunc();
+    document.getElementById("score").innerHTML = score.mul(100).trunc().div(100);
     
 }
 
