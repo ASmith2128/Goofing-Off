@@ -16,7 +16,7 @@ function update() {
 
 function sup1() {
     let needed = su[0].add(1).pow(1.1).mult(10)
-    if (score.gte_tolerance(needed)) {
+    if (score.gte_tolerance(needed,0.1)) {
         su[0].add(1);
         base.add(1);
     }
