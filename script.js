@@ -32,5 +32,5 @@ hello();
 
 console.log("Script Loaded.")
 
-let x = new Decimal(99999e11);
+let x = new Decimal(99999);
 console.log(x);
