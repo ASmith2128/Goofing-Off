@@ -3,10 +3,10 @@ let score = new Decimal(0);
 
 
 function update() {
-    score = score.add(1);
+    score = score.add(0.05);
 
     
-    document.getElementById("score").innerHTML = score;
+    document.getElementById("score").innerHTML = score.trunc();
     
 }
 
