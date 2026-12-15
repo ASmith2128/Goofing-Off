@@ -3,8 +3,11 @@ let score = new Decimal(0);
 
 
 function update() {
-    document.getElementById("score").innerHTML = score;
     score = add(score,1);
+
+    
+    document.getElementById("score").innerHTML = score;
+    
 }
 
 
