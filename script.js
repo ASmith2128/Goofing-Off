@@ -32,5 +32,10 @@ hello();
 
 console.log("Script Loaded.")
 
-let x = new Decimal(99999);
-console.log(x);
+// what am i even doin
+git clone git://github.com/Patashu/break_eternity.js.git
+cd break_infinity.js
+
+npm ci
+
+npm run build
