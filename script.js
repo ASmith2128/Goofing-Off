@@ -6,12 +6,12 @@ let based = new Decimal(1);
 let multi = new Decimal(1);
 let exp = new Decimal(1);
 
-let sup1 = document.getElementById("su1")
+let supe1 = document.getElementById("su1")
 function update() {
     score = score.plus(based.mul(multi).pow(exp).div(ts));
 
-    sup1.h5.innerHTML = "Cost: " + new Decimal(su[0].add(1).mul(10).pow(1.1).trunc());
-    sup1.p.innerHTML = su[0] + "/" + suma[0];
+    supe1.h5.innerHTML = "Cost: " + new Decimal(su[0].add(1).mul(10).pow(1.1).trunc());
+    supe1.p.innerHTML = su[0] + "/" + suma[0];
     document.getElementById("score").innerHTML = score.mul(100).trunc().div(100);
     
 }
