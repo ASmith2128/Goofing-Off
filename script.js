@@ -2,12 +2,12 @@ let ts = new Decimal(20);
 let sua1 = new Decimal(0);
 let score = new Decimal(0);
 let base = new Decimal(1);
-let mult = new Decimal(1);
+let multi = new Decimal(1);
 let exp = new Decimal(1);
 
 
 function update() {
-    score = score.add((base/ts).mul(mult).pow(exp));
+    score = score.add((base/ts).mult(multi).pow(exp));
 
     
     document.getElementById("score").innerHTML = score;
