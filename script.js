@@ -15,7 +15,7 @@ function update() {
 }
 
 function sup1() {
-    let needed = su[0].add(1).mul(10).pow(1.1)
+    let needed = new Decimal(su[0].add(1).mul(10).pow(1.1))
     if (score.gte(needed)) {
         su[0].add(1);
         based.add(1);
