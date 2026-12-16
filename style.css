@@ -17,7 +17,7 @@ scoreUpgrade {
     height: fit-content;
     margin: auto;
     border-color:white;
-    border-size:5px;
+    border-width:5px;
     border-style:solid;
     padding:0 5px;
 }
