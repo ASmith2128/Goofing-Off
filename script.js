@@ -7,7 +7,7 @@ let exp = new Decimal(1);
 
 
 function update() {
-    score = score.add(based.mul(multi).pow(exp).div(ts));
+    score = score.plus(based.mul(multi).pow(exp).div(ts));
 
     
     document.getElementById("score").innerHTML = score;
@@ -17,8 +17,8 @@ function update() {
 function sup1() {
     let needed = new Decimal(su[0].add(1).mul(10).pow(1.1))
     if (score.gte(needed)) {
-        su[0].add(1);
-        based.add(1);
+        su[0].plus(1);
+        based.plus(1);
         score.sub(needed);
         console.log("bought");
     }
