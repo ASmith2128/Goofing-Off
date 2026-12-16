@@ -11,5 +11,5 @@ body {
 
 scoreUpgrade {
     background-color: cyan;
-    
+    display: block;
 }
