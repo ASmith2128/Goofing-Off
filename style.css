@@ -6,9 +6,10 @@ body {
     height:100%;
     font-family:'Times New Roman', Times, serif;
     text-align: center;
+    display: block;
 }
 
 scoreUpgrade {
     background-color: cyan;
-    display: flex;
+    
 }
