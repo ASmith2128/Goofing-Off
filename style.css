@@ -15,3 +15,6 @@ scoreUpgrade {
     width: fit-content;
     height: fit-content;
 }
+scoreUpgrades {
+    margin: auto;
+}

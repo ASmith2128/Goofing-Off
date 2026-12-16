@@ -10,7 +10,7 @@ function update() {
     score = score.plus(based.mul(multi).pow(exp).div(ts));
 
     
-    document.getElementById("score").innerHTML = score;
+    document.getElementById("score").innerHTML = score.mul(100).trunc().div(100);
     
 }
 
