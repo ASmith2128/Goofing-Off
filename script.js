@@ -17,9 +17,9 @@ function update() {
 function sup1() {
     let needed = new Decimal(su[0].add(1).mul(10).pow(1.1))
     if (score.gte(needed)) {
-        su[0].plus(new Decimal(1));
-        based.plus(new Decimal(1));
-        score.minus(needed);
+        su[0] = su[0].plus(new Decimal(1));
+        based = based.plus(new Decimal(1));
+        score = score.minus(needed);
         console.log("bought");
     }
     console.log("clicked");
