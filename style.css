@@ -12,4 +12,6 @@ body {
 scoreUpgrade {
     background-color: cyan;
     display: block;
+    width: fit-content;
+    height: fit-content;
 }
