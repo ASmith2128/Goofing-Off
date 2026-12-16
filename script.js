@@ -27,7 +27,7 @@ function sup1() {
     console.log("clicked");
 }
 
-sup1.addEventListener("click", sup1);
+supe1.addEventListener("click", sup1);
 
 console.log("Script Loaded.")
 update();
