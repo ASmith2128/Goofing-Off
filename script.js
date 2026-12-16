@@ -7,7 +7,7 @@ let exp = new Decimal(1);
 
 
 function update() {
-    score = score.add(based.mult(multi).pow(exp).div(ts));
+    score = score.add(based.mul(multi).pow(exp).div(ts));
 
     
     document.getElementById("score").innerHTML = score;
@@ -15,7 +15,7 @@ function update() {
 }
 
 function sup1() {
-    let needed = su[0].add(1).mult(10).pow(1.1)
+    let needed = su[0].add(1).mul(10).pow(1.1)
     if (score.gte(needed)) {
         su[0].add(1);
         based.add(1);
