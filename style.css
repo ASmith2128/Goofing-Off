@@ -16,3 +16,7 @@ scoreUpgrade {
     height: fit-content;
     margin: auto;
 }
+
+score h1 {
+    text-align: left;
+}
