@@ -19,7 +19,10 @@ function sup1() {
     if (score.gte(needed)) {
         su[0].add(1);
         based.add(1);
+        score.sub(needed);
+        console.log("bought");
     }
+    console.log("clicked");
 }
 
 document.getElementById("su1").addEventListener("click", sup1);
