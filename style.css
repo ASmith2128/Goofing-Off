@@ -9,3 +9,6 @@ body {
     display: block;
 }
 
+score h1 {
+    text-align: left;
+}
