@@ -9,33 +9,3 @@ body {
     display: block;
 }
 
-scoreUpgrade {
-    background-color: #393939;
-    display: block;
-    opacity: 90%;
-    width: fit-content;
-    height: fit-content;
-    margin: auto;
-    border-color:white;
-    border-width:5px;
-    border-style:solid;
-    padding:0 5px;
-}
-
-scoreUpgrade h4 {
-    font-size:18px;
-    opacity:100%;
-}
-
-scoreUpgrade h5 {
-    font-size:12px;
-    opacity:100%;
-}
-
-scoreUpgrade p {
-    font-size:10px;
-    opacity:100%;
-}
-score h1 {
-    text-align: left;
-}

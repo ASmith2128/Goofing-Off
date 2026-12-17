@@ -1,8 +1,7 @@
 let ts = new Decimal(20);
 let score = new Decimal(0);
-let based = new Decimal(1);
-let multi = new Decimal(1);
-let exp = new Decimal(1);
+let su = [new Decimal(0)];
+let suma = [new Decimal(100)];
 
 function start() {
 
@@ -13,14 +12,14 @@ function start() {
 }
 
 function update() {
-    score = score.plus(based.mul(multi).pow(exp).div(ts));
+    score = score.plus((su[0].plus(new Decimal(1))).div(ts));
     document.getElementById("score").innerHTML = score.mul(100).trunc().div(100);
     
 }
 
 
 start();
-console.log("Script Loaded.")
+console.log("Script Loaded.");
 
 
 
