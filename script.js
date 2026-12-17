@@ -2,9 +2,10 @@ let ts = new Decimal(20);
 let score = new Decimal(0);
 let su = [new Decimal(0)];
 let suma = [new Decimal(100)];
+let upgr = [];
 
 function start() {
-
+    upgr.push(upgrade(1,"+1 Base Score"));
 
 
 
@@ -14,10 +15,31 @@ function start() {
 function update() {
     score = score.plus((su[0].plus(new Decimal(1))).div(ts));
     document.getElementById("score").innerHTML = score.mul(100).trunc().div(100);
+    for (let i = 0; i < upgr.length; i++) {
+        upgr[i].upgrate;
+    }
     
 }
 
+function upgrade(id,desc) {
+    if (id == 1) {
+        
+        let element = document.createElement("SUpgrade");
+        document.getElementById("SUHolder").appendChild(element);
+        let title = document.createElement("h4");
+        let cost = document.createElement("h5");
+        let amount = document.createElement("p");
+        title.innerHTML = desc;
+        document.getElementById("SUHolder").appendChild(title);
+        document.getElementById("SUHolder").appendChild(cost);
+        document.getElementById("SUHolder").appendChild(amount);
 
+        this.upgrate = function {
+            cost.innerHTML = "Cost: " + su[0].plus(new Decimal(1)).mul(new Decimal(10)).pow(new Decimal(1.1)).trunc();
+            amount.innerHTML = su[0] + suma[0];
+        }
+    }
+}
 start();
 console.log("Script Loaded.");
 

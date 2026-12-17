@@ -12,3 +12,11 @@ body {
 score h1 {
     text-align: left;
 }
+
+scoreUpgrades {
+    display:flex;
+}
+
+SUpgrade {
+    display: block;
+}
