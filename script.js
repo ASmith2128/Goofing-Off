@@ -43,7 +43,7 @@ function upgrade(id,desc) {
             }
         }
         element.addEventListener("click", this.upclicked);
-        
+
 
         this.upgrate = function() {
             cost.innerHTML = "Cost: " + su[0].plus(new Decimal(1)).mul(new Decimal(10)).mul(new Decimal(1.1).pow(su[0])).trunc();
@@ -93,11 +93,11 @@ function upgrade(id,desc) {
         element.appendChild(cost);
         element.appendChild(amount);
 
-        this.updateCost = function() {
+        function updateCost() {
             loss = new Decimal(2).pow(2).pow(su[id-1]).mul(new Decimal(1000));
         }
         this.upclicked = function() {
-            this.updateCost();
+            updateCost();
             if (score.gte(loss) && su[id-1].lt(suma[id-1])) {
                 score = score.sub(loss);
                 su[id-1] = su[id-1].plus(new Decimal(1));
@@ -106,7 +106,7 @@ function upgrade(id,desc) {
         element.addEventListener("click", this.upclicked);
 
         this.upgrate = function() {
-            this.updateCost();
+            updateCost();
             cost.innerHTML = "Cost: " + loss;
             amount.innerHTML = su[id-1] + "/" + suma[id-1];
         }
