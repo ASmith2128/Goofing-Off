@@ -35,9 +35,9 @@ function upgrade(id,desc) {
         element.appendChild(amount);
         this.upclicked = function() {
             console.log("clicked")
-            if (gte(score,su[0].plus(new Decimal(1)).mul(new Decimal(10)).pow(new Decimal(1.1)).trunc()) && lte(su[0],suma[0])) {
-                score.sub(su[0].plus(new Decimal(1)).mul(new Decimal(10)).pow(new Decimal(1.1)).trunc());
-                su[0].plus(new Decimal(1));
+            if (score.gte(su[0].plus(new Decimal(1)).mul(new Decimal(10)).pow(new Decimal(1.1)).trunc()) && su[0].lt(suma[0])) {
+                score = score.sub(su[0].plus(new Decimal(1)).mul(new Decimal(10)).pow(new Decimal(1.1)).trunc());
+                su[0] = su[0].plus(new Decimal(1));
             }
         }
         element.addEventListener("click", this.upclicked);
