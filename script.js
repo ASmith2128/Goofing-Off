@@ -1,11 +1,12 @@
 let ts = new Decimal(20);
 let score = new Decimal(0);
-let su = [new Decimal(0)];
-let suma = [new Decimal(100)];
+let su = [new Decimal(0),new Decimal(0)];
+let suma = [new Decimal(100),new Decimal(100)];
 let upgr = [];
 
 function start() {
-    upgr.push(new upgrade(1,"+1 Base Score"));
+    upgr.push(new upgrade(1,"+1 Base Score Gain"));
+    upgr.push(new upgrade(2,"+100% Score Gain"));
 
 
 
@@ -34,7 +35,7 @@ function upgrade(id,desc) {
         element.appendChild(cost);
         element.appendChild(amount);
         this.upclicked = function() {
-            console.log("clicked")
+            
             if (score.gte(su[0].plus(new Decimal(1)).mul(new Decimal(10)).pow(new Decimal(1.1)).trunc()) && su[0].lt(suma[0])) {
                 score = score.sub(su[0].plus(new Decimal(1)).mul(new Decimal(10)).pow(new Decimal(1.1)).trunc());
                 su[0] = su[0].plus(new Decimal(1));
@@ -45,6 +46,34 @@ function upgrade(id,desc) {
         this.upgrate = function() {
             cost.innerHTML = "Cost: " + su[0].plus(new Decimal(1)).mul(new Decimal(10)).pow(new Decimal(1.1)).trunc();
             amount.innerHTML = su[0] + "/" + suma[0];
+        }
+
+        
+    }
+
+    if (id == 2) {
+        
+        let element = document.createElement("supgrade");
+        document.getElementById("SUHolder").appendChild(element);
+        let title = document.createElement("h4");
+        let cost = document.createElement("h5");
+        let amount = document.createElement("p");
+        title.innerHTML = desc;
+        element.appendChild(title);
+        element.appendChild(cost);
+        element.appendChild(amount);
+        this.upclicked = function() {
+            
+            if (score.gte(new Decimal(3).pow(su[id-1]).mul(new Decimal(100)).pow(new Decimal(1.1)).trunc()) && su[id-1].lt(suma[id-1])) {
+                score = score.sub(new Decimal(3).pow(su[id-1]).mul(new Decimal(100)).pow(new Decimal(1.1)).trunc());
+                su[id-1] = su[id-1].plus(new Decimal(1));
+            }
+        }
+        element.addEventListener("click", this.upclicked);
+
+        this.upgrate = function() {
+            cost.innerHTML = "Cost: " + new Decimal(3).pow(su[id-1]).mul(new Decimal(100)).pow(new Decimal(1.1)).trunc();
+            amount.innerHTML = su[id-1] + "/" + suma[id-1];
         }
 
         
