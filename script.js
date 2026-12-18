@@ -24,15 +24,15 @@ function update() {
 function upgrade(id,desc) {
     if (id == 1) {
         
-        let element = document.createElement("SUpgrade");
+        let element = document.createElement("supgrade");
         document.getElementById("SUHolder").appendChild(element);
         let title = document.createElement("h4");
         let cost = document.createElement("h5");
         let amount = document.createElement("p");
         title.innerHTML = desc;
-        document.getElementById("SUHolder").appendChild(title);
-        document.getElementById("SUHolder").appendChild(cost);
-        document.getElementById("SUHolder").appendChild(amount);
+        element.appendChild(title);
+        element.appendChild(cost);
+        element.appendChild(amount);
 
         this.upgrate = function() {
             cost.innerHTML = "Cost: " + su[0].plus(new Decimal(1)).mul(new Decimal(10)).pow(new Decimal(1.1)).trunc();
