@@ -9,7 +9,7 @@ function start() {
     upgr.push(new upgrade(2,"+100% Score Gain"));
     upgr.push(new upgrade(3,"x2 Score Gain"));
     upgr.push(new upgrade(4,"+^1.01 Score Gain"));
-    upgr.push(new upgrade(3,"x10 Score Gain"));
+    upgr.push(new upgrade(5,"x10 Score Gain"));
 
 
 
