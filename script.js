@@ -5,7 +5,7 @@ let suma = [new Decimal(100)];
 let upgr = [];
 
 function start() {
-    upgr.push(upgrade(1,"+1 Base Score"));
+    upgr.push(new upgrade(1,"+1 Base Score"));
 
 
 
