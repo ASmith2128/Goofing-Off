@@ -36,15 +36,15 @@ function upgrade(id,desc) {
         element.appendChild(amount);
         this.upclicked = function() {
             
-            if (score.gte(su[0].plus(new Decimal(1)).mul(new Decimal(10)).pow(new Decimal(1.1)).trunc()) && su[0].lt(suma[0])) {
-                score = score.sub(su[0].plus(new Decimal(1)).mul(new Decimal(10)).pow(new Decimal(1.1)).trunc());
+            if (score.gte(su[0].plus(new Decimal(1)).mul(new Decimal(10)).trunc()) && su[0].lt(suma[0])) {
+                score = score.sub(su[0].plus(new Decimal(1)).mul(new Decimal(10)).trunc());
                 su[0] = su[0].plus(new Decimal(1));
             }
         }
         element.addEventListener("click", this.upclicked);
 
         this.upgrate = function() {
-            cost.innerHTML = "Cost: " + su[0].plus(new Decimal(1)).mul(new Decimal(10)).pow(new Decimal(1.1)).trunc();
+            cost.innerHTML = "Cost: " + su[0].plus(new Decimal(1)).mul(new Decimal(10)).trunc();
             amount.innerHTML = su[0] + "/" + suma[0];
         }
 
@@ -64,15 +64,15 @@ function upgrade(id,desc) {
         element.appendChild(amount);
         this.upclicked = function() {
             
-            if (score.gte(new Decimal(3).pow(su[id-1]).mul(new Decimal(100)).pow(new Decimal(1.1)).trunc()) && su[id-1].lt(suma[id-1])) {
-                score = score.sub(new Decimal(3).pow(su[id-1]).mul(new Decimal(100)).pow(new Decimal(1.1)).trunc());
+            if (score.gte(new Decimal(3).pow(su[id-1]).mul(new Decimal(100)).trunc()) && su[id-1].lt(suma[id-1])) {
+                score = score.sub(new Decimal(3).pow(su[id-1]).mul(new Decimal(100)).trunc());
                 su[id-1] = su[id-1].plus(new Decimal(1));
             }
         }
         element.addEventListener("click", this.upclicked);
 
         this.upgrate = function() {
-            cost.innerHTML = "Cost: " + new Decimal(3).pow(su[id-1]).mul(new Decimal(100)).pow(new Decimal(1.1)).trunc();
+            cost.innerHTML = "Cost: " + new Decimal(3).pow(su[id-1]).mul(new Decimal(100)).trunc();
             amount.innerHTML = su[id-1] + "/" + suma[id-1];
         }
 
