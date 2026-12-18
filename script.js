@@ -7,6 +7,7 @@ let upgr = [];
 function start() {
     upgr.push(new upgrade(1,"+1 Base Score Gain"));
     upgr.push(new upgrade(2,"+100% Score Gain"));
+    upgr.push(new upgrade(3,"x2 Score Gain"));
 
 
 
