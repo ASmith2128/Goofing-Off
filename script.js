@@ -36,15 +36,15 @@ function upgrade(id,desc) {
         element.appendChild(amount);
         this.upclicked = function() {
             
-            if (score.gte(su[0].plus(new Decimal(1)).mul(new Decimal(10)).trunc()) && su[0].lt(suma[0])) {
-                score = score.sub(su[0].plus(new Decimal(1)).mul(new Decimal(10)).trunc());
+            if (score.gte(su[0].plus(new Decimal(1)).mul(new Decimal(10)).mul(new Decimal(1.1).pow(su[0])).trunc()) && su[0].lt(suma[0])) {
+                score = score.sub(su[0].plus(new Decimal(1)).mul(new Decimal(10)).mul(new Decimal(1.1).pow(su[0])).trunc());
                 su[0] = su[0].plus(new Decimal(1));
             }
         }
         element.addEventListener("click", this.upclicked);
 
         this.upgrate = function() {
-            cost.innerHTML = "Cost: " + su[0].plus(new Decimal(1)).mul(new Decimal(10)).trunc();
+            cost.innerHTML = "Cost: " + su[0].plus(new Decimal(1)).mul(new Decimal(10)).mul(new Decimal(1.1).pow(su[0])).trunc();
             amount.innerHTML = su[0] + "/" + suma[0];
         }
 
