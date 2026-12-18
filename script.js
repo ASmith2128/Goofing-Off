@@ -128,7 +128,7 @@ function upgrade(id,desc) {
         element.appendChild(amount);
 
         function updateCost() {
-            loss = new Decimal(3).pow(3).pow(su[id-1]).mul(new Decimal(10000)).mul(new Decimal(1.1).tetrate(su[3])).trunc();
+            loss = new Decimal(3).pow(3).pow(su[id-1]).mul(new Decimal(10000)).mul(new Decimal(1.1).tetrate(su[3],new Decimal(1), true)).trunc();
         }
         this.upclicked = function() {
             updateCost();
@@ -160,7 +160,7 @@ function upgrade(id,desc) {
         element.appendChild(amount);
 
         function updateCost() {
-            loss = new Decimal(3).pow(3).pow(su[id-1]).mul(new Decimal(1000000)).mul(new Decimal(1.2).tetrate(su[4])).trunc();
+            loss = new Decimal(3).pow(3).pow(su[id-1]).mul(new Decimal(1000000)).mul(new Decimal(1.2).tetrate(su[4],new Decimal(1), true)).trunc();
         }
         this.upclicked = function() {
             updateCost();
