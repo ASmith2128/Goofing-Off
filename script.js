@@ -1,7 +1,7 @@
 let ts = new Decimal(20);
 let score = new Decimal(0);
-let su = [new Decimal(0),new Decimal(0)];
-let suma = [new Decimal(100),new Decimal(100)];
+let su = [new Decimal(0),new Decimal(0),new Decimal(0)];
+let suma = [new Decimal(100),new Decimal(100),new Decimal(100)];
 let upgr = [];
 
 function start() {
@@ -14,7 +14,7 @@ function start() {
 }
 
 function update() {
-    score = score.plus((su[0].plus(new Decimal(1)).mul(su[1].plus(new Decimal(1)))).div(ts));
+    score = score.plus((su[0].plus(new Decimal(1)).mul(su[1].plus(new Decimal(1))).mul(new Decimal(2).pow(su[2]))).div(ts));
     document.getElementById("score").innerHTML = score.mul(100).trunc().div(100);
     for (let i = 0; i < upgr.length; i++) {
         upgr[i].upgrate();
@@ -73,6 +73,39 @@ function upgrade(id,desc) {
 
         this.upgrate = function() {
             cost.innerHTML = "Cost: " + new Decimal(3).pow(su[id-1]).mul(new Decimal(100)).trunc();
+            amount.innerHTML = su[id-1] + "/" + suma[id-1];
+        }
+
+        
+    }
+
+    if (id == 3) {
+        let loss = 0;
+        let element = document.createElement("supgrade");
+        document.getElementById("SUHolder").appendChild(element);
+        let title = document.createElement("h4");
+        let cost = document.createElement("h5");
+        let amount = document.createElement("p");
+        title.innerHTML = desc;
+        element.appendChild(title);
+        element.appendChild(cost);
+        element.appendChild(amount);
+
+        this.updateCost = function() {
+            loss = new Decimal(2).pow(2).pow(su[id-1]).mul(new Decimal(1000));
+        }
+        this.upclicked = function() {
+            this.updateCost();
+            if (score.gte(loss) && su[id-1].lt(suma[id-1])) {
+                score = score.sub(loss);
+                su[id-1] = su[id-1].plus(new Decimal(1));
+            }
+        }
+        element.addEventListener("click", this.upclicked);
+
+        this.upgrate = function() {
+            this.updateCost();
+            cost.innerHTML = "Cost: " + loss;
             amount.innerHTML = su[id-1] + "/" + suma[id-1];
         }
 
