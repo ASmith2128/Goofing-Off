@@ -34,6 +34,7 @@ function upgrade(id,desc) {
         element.appendChild(cost);
         element.appendChild(amount);
         function upclicked() {
+            console.log("clicked")
             if (score.gte(su[0].plus(new Decimal(1)).mul(new Decimal(10)).pow(new Decimal(1.1)).trunc()) && su[0].lte(suma[0])) {
                 score.sub(su[0].plus(new Decimal(1)).mul(new Decimal(10)).pow(new Decimal(1.1)).trunc());
                 su[0].plus(new Decimal(1));
