@@ -16,7 +16,7 @@ function update() {
     score = score.plus((su[0].plus(new Decimal(1))).div(ts));
     document.getElementById("score").innerHTML = score.mul(100).trunc().div(100);
     for (let i = 0; i < upgr.length; i++) {
-        upgr[i].upgrate;
+        upgr[i].upgrate();
     }
     
 }
