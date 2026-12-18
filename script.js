@@ -43,6 +43,7 @@ function upgrade(id,desc) {
             }
         }
         element.addEventListener("click", this.upclicked);
+        
 
         this.upgrate = function() {
             cost.innerHTML = "Cost: " + su[0].plus(new Decimal(1)).mul(new Decimal(10)).mul(new Decimal(1.1).pow(su[0])).trunc();
