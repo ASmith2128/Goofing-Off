@@ -14,9 +14,24 @@ score h1 {
 }
 
 scoreUpgrades {
+    justify-content:center;
     display:flex;
+    width:90%;
+    padding:5px;
+    margin:auto;
+    background-color:#282828;
+    border-color:#6a6a6a;
+    border-style:solid;
+    border-width:3px;
 }
 
 supgrade {
     display: block;
+    text-align:center;
+    width:18%;
+    margin:1%;
+    background-color:#515151;
+    border-color:#ffffff;
+    border-style:solid;
+    border-width:3px;
 }
