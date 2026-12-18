@@ -36,7 +36,7 @@ function upgrade(id,desc) {
 
         this.upgrate = function() {
             cost.innerHTML = "Cost: " + su[0].plus(new Decimal(1)).mul(new Decimal(10)).pow(new Decimal(1.1)).trunc();
-            amount.innerHTML = su[0] + suma[0];
+            amount.innerHTML = su[0] + "/" + suma[0];
         }
     }
 }
